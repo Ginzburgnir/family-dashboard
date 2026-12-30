@@ -8,12 +8,12 @@
       "homework": [],
       "messages": [],
       "notifications": [],
-      "last_updated": "2026-12-30T17:33:33.253154",
+      "last_updated": "2026-12-30T20:31:27.000645",
       "error": "login_failed",
       "_schedule_debug": null
     }
   ],
-  "generated_at": "2026-12-30T17:33:32.989871",
+  "generated_at": "2026-12-30T20:31:26.532910",
   "status": "ok",
   "calendar_events": []
 }
